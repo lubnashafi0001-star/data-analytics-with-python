@@ -26,11 +26,47 @@ This repository contains implementations of core data analytics techniques using
 * Scikit-learn
 * Statsmodels
 
-## Datasets Used
 
-* Airline Passengers Dataset
-* Healthcare Dataset
-* Other sample datasets for analytics tasks
+
+## Dataset Links
+
+### Data Loading / Preprocessing / Visualization / Statistical Analysis
+
+Sample Dataset:
+https://www.kaggle.com/datasets
+
+### Regression Analysis
+
+House Prices Dataset:
+https://www.kaggle.com/datasets/rishitaverma02/house-prices-advanced-regression-techniques
+
+### Classification Techniques
+
+Heart Disease Dataset:
+https://www.kaggle.com/datasets/sintariosatya/heart-disease-dataset
+
+### Clustering Algorithms
+
+Mall Customer Segmentation Dataset:
+https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python
+
+### Dimensionality Reduction (PCA)
+
+Customer Segmentation Dataset:
+https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python
+
+### Time Series Analysis
+
+Airline Passenger Dataset:
+https://www.kaggle.com/datasets/vedatgul/airline-passengers
+
+### Mini Project (Healthcare)
+
+Heart Disease Dataset:
+https://www.kaggle.com/datasets/sintariosatya/heart-disease-dataset
+
+
+
 
 ## Author
 
